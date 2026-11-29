@@ -74,9 +74,15 @@ ARM64 包用的是 Google 官方 ARM64 浏览器和同架构的 Chrome++ 组件�
 
 ## 相关项目
 
-- [ChromiumPortable](https://github.com/Piracola/ChromiumPortable)：通用构建核心，Chrome++ 组件随引擎包从它的 `setdll/` 目录发布，上游同步也在那里完成
+- [ChromiumPortable](https://github.com/Piracola/ChromiumPortable)：通用构建核心，Chrome++ 组件随引擎包从它的 `setdll/` 目录发布，上游同步与每日巡检也在那里
 - [Edge_Portable](https://github.com/Piracola/Edge_Portable)：同系列 Microsoft Edge 便携版
 - [Helium_Portable](https://github.com/Piracola/Helium_Portable)：同系列 Helium 便携版
+- [Brave_Portable](https://github.com/Piracola/Brave_Portable)：同系列 Brave 便携版
+- [Vivaldi_Portable](https://github.com/Piracola/Vivaldi_Portable)：同系列 Vivaldi 便携版
+- [Thorium_Portable](https://github.com/Piracola/Thorium_Portable)：同系列 Thorium 便携版
+- [Opera_Portable](https://github.com/Piracola/Opera_Portable)：同系列 Opera 便携版
+- [CSE360_Portable](https://github.com/Piracola/CSE360_Portable)：同系列 360 极速浏览器 X 便携版
+- [下载站](https://piracola.github.io/ChromiumPortable/)：所有便携版的下载入口与使用说明
 
 <details>
 <summary>致谢</summary>
