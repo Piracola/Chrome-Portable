@@ -19,8 +19,6 @@
 
 本项目由 [ChromiumPortable](https://github.com/Piracola/ChromiumPortable) 的 `watch-upstream` 工作流每日检查 Google 官方 Chrome 离线安装包更新，发现新版本后向本仓库派发构建，再由 GitHub Actions 集成 Chrome++ 并封装为便携版。Stable 与 Beta 两个渠道分别提供 Windows x64 与 ARM64 压缩包，发布在同一个 GitHub Release 下。
 
-构建系统由 [ChromiumPortable](https://github.com/Piracola/ChromiumPortable) 提供，本仓库只保存构建配置；本地构建步骤见核心仓的[开发文档](https://github.com/Piracola/ChromiumPortable/blob/main/docs/DEVELOPMENT.md)。
-
 ## 快速开始
 
 1. 从 [Releases](https://github.com/Piracola/Chrome-Portable/releases/latest) 下载压缩包（`Chrome++_stable_...7z` 为正式版，`Chrome++_beta_...7z` 为测试版），解压到任意位置。
@@ -74,18 +72,27 @@ ARM64 包用的是 Google 官方 ARM64 浏览器和同架构的 Chrome++ 组件�
 
 ## 相关项目
 
-- [ChromiumPortable](https://github.com/Piracola/ChromiumPortable)：通用构建核心，Chrome++ 组件随引擎包从它的 `setdll/` 目录发布，上游同步与每日巡检也在那里
-- [Edge_Portable](https://github.com/Piracola/Edge_Portable)：同系列 Microsoft Edge 便携版
-- [Helium_Portable](https://github.com/Piracola/Helium_Portable)：同系列 Helium 便携版
-- [Brave_Portable](https://github.com/Piracola/Brave_Portable)：同系列 Brave 便携版
-- [Vivaldi_Portable](https://github.com/Piracola/Vivaldi_Portable)：同系列 Vivaldi 便携版
-- [Thorium_Portable](https://github.com/Piracola/Thorium_Portable)：同系列 Thorium 便携版
-- [Opera_Portable](https://github.com/Piracola/Opera_Portable)：同系列 Opera 便携版
-- [CSE360_Portable](https://github.com/Piracola/CSE360_Portable)：同系列 360 极速浏览器 X 便携版
-- [下载站](https://piracola.github.io/ChromiumPortable/)：所有便携版的下载入口与使用说明
+<details>
+<summary>全部渠道</summary>
+
+| 项目 | 仓库 |
+| --- | --- |
+| **构建核心** | [ChromiumPortable](https://github.com/Piracola/ChromiumPortable) |
+| **Microsoft Edge 便携版** | [Edge_Portable](https://github.com/Piracola/Edge_Portable) |
+| **Helium 便携版** | [Helium_Portable](https://github.com/Piracola/Helium_Portable) |
+| **Brave 便携版** | [Brave_Portable](https://github.com/Piracola/Brave_Portable) |
+| **Vivaldi 便携版** | [Vivaldi_Portable](https://github.com/Piracola/Vivaldi_Portable) |
+| **Thorium 便携版** | [Thorium_Portable](https://github.com/Piracola/Thorium_Portable) |
+| **Opera 便携版** | [Opera_Portable](https://github.com/Piracola/Opera_Portable) |
+| **360 极速浏览器 X 便携版** | [CSE360_Portable](https://github.com/Piracola/CSE360_Portable) |
+| **下载站** | [piracola.github.io/ChromiumPortable](https://piracola.github.io/ChromiumPortable/) |
+
+</details>
 
 <details>
 <summary>致谢</summary>
+
+构建系统由 [ChromiumPortable](https://github.com/Piracola/ChromiumPortable) 提供，本仓库只保存构建配置；本地构建步骤见核心仓的[开发文档](https://github.com/Piracola/ChromiumPortable/blob/main/docs/DEVELOPMENT.md)。
 
 本项目使用以下开源项目与上游服务：
 
