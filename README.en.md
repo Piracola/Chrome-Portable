@@ -119,7 +119,7 @@ Source in this repository is MIT licensed.
 
 <!-- Badge labels: percent-encode spaces, otherwise shields.io cannot parse the URL. -->
 [badge-release]: https://img.shields.io/github/v/release/Piracola/Chrome-Portable?display_name=tag&style=flat-square&color=d8653f&label=latest%20release
-[badge-downloads]: https://img.shields.io/github/downloads/Piracola/Chrome-Portable/total?style=flat-square&color=2ea043&label=total%20downloads
+[badge-downloads]: https://img.shields.io/endpoint?url=https%3A%2F%2Fpiracola.github.io%2FChromiumPortable%2Fdata%2Fdownloads%2Fchrome.json&style=flat-square&color=2ea043&label=total%20downloads
 [badge-build]: https://img.shields.io/github/actions/workflow/status/Piracola/Chrome-Portable/build.yml?branch=main&style=flat-square&label=build%20status
 [badge-license]: https://img.shields.io/github/license/Piracola/Chrome-Portable?style=flat-square&color=6e7681&label=license
 
