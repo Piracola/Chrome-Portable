@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "assets": {
+    "905687353": {
+      "name": "Chrome++_beta_arm64_161.0.8219.4_2026-12-19.7z",
+      "downloadCount": 0
+    },
+    "905687354": {
+      "name": "Chrome++_stable_159.0.8154.113_2026-12-19.7z",
+      "downloadCount": 46
+    },
+    "905687355": {
+      "name": "Chrome++_beta_161.0.8219.4_2026-12-19.7z",
+      "downloadCount": 3
+    },
+    "905687356": {
+      "name": "Chrome++_stable_arm64_159.0.8154.113_2026-12-19.7z",
+      "downloadCount": 2
+    }
+  }
+}
