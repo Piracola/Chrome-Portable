@@ -16,6 +16,22 @@
     "905687356": {
       "name": "Chrome++_stable_arm64_159.0.8154.113_2026-12-19.7z",
       "downloadCount": 2
+    },
+    "913234289": {
+      "name": "Chrome++_beta_161.0.8219.4_2026-12-21.7z",
+      "downloadCount": 35
+    },
+    "913234290": {
+      "name": "Chrome++_stable_arm64_159.0.8154.113_2026-12-21.7z",
+      "downloadCount": 9
+    },
+    "913234291": {
+      "name": "Chrome++_beta_arm64_161.0.8219.4_2026-12-21.7z",
+      "downloadCount": 3
+    },
+    "913234292": {
+      "name": "Chrome++_stable_159.0.8154.113_2026-12-21.7z",
+      "downloadCount": 297
     }
   }
 }
